@@ -39,10 +39,9 @@ current-sample reproducibility
   split-zero test-error subsets without rewrite detectors, without L2D, and
   with L2D at the fewest detector count; it adds bitmasks 1, 2, 16385, and
   32767 and records tie counts
-- the current-sample snapshot builder and singleton check are kept with the
-  run artifact's input manifest; compare each split-zero singleton against the
-  corresponding from-scratch `detector_fits/NAME.csv` row and raise on any
-  rate difference before exhaustive evaluation
+- `body_swap_detector_snapshot.py` compares each split-zero singleton against
+  the corresponding from-scratch `detector_fits/NAME.csv` row and raises on
+  any rate difference before exhaustive evaluation
 
 comparison artifacts
 - `saved_split_rows.csv` has one row per attempted subset, including status and the four saved-split rates
