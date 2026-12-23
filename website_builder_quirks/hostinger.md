@@ -92,3 +92,23 @@
 - **verified unknown:** no cited public bulk-generation API or express browser-
   automation permission exists for this consumer builder. Do not infer bulk
   permission from the advertised “Unlimited” hosting plan.
+
+## Saved trial site and baseline use
+
+🤖 Checked 2026-12-23 on the 35 saved pages of the trial site "Cascadia Footnotes".
+
+- **result:** usable as AI-generated baseline pages. The site is one site, so it
+  adds at most one site to the baseline.
+- the pages are captures of the editor preview, about 2.5 MB each, but
+  `low_pcents_n_extraction` returned the site's own text with no "Hostinger" or
+  "Preview" text on any page.
+- all 35 pass `dolma_quality_filter`; 30 also have at least 200 cleaned tokens
+  (Falcon-7B tokenizer). A site needs 15 eligible pages.
+- none passes the older `DW_FILTER`: at most 56% of a page's text is in large
+  blocks, and that filter needs 75%.
+- not checked: the within-site duplicate-text limit (50%), and detector scores.
+  The pages had no extraction or classification rows in the database.
+- **where:** database `degentweb`, `crawl_src_id` 2308, `crawl_id`
+  135470125-135470159. An export with SHA-256 sums that match the database is in
+  the git-ignored `data/sitegen_hostinger_archives/` of the main repository.
+- the trial site is deleted, so it cannot be crawled again.
