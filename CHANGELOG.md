@@ -46,8 +46,8 @@
 
 ## 2025-06-24
 
-- NLP researchers hinted worse Binocular results from new models are due to
-    model being less similar to ChatGPT-3.5
+- hypothesis: Binoculars does worse on new models because they are less similar
+    to ChatGPT-3.5
 - removed Playwright thread bottleneck and scaled task spawning by
     available resources
 - set up SQLite concurrent writes and Rust+Python codebase for maintenance
