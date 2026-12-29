@@ -35,7 +35,7 @@
     - Trafilatura [@barbaresi2021trafilatura]
         is SoTA [@bevendorff2023empirical; @reeve2024evaluation]
 - balancing network, CPU, and
-    GPU load during crawling could be a contribution (Shaoyu)
+    GPU load during crawling could be a contribution
 
 ## Generated text detection
 
