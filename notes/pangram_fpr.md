@@ -7,13 +7,11 @@ status
 - 605 2014 Common Crawl negative pages sampled to match the 605 already-scored generated Pangram pages
 - five sealed source-1093 pages plus 600 source-1249 pages, 200-word floor, training-baseline overlap 0
 - index: `.runtime/pangram-fpr/negative-605.jsonl`
-- trial credits used up; dashboard 0 left
-- scored with free trial credits; no paid signup
 
 results
 
 - 605 2014 negatives sized to the generated-page count: all Human, 0 AI, 0 Mixed
-- 73 later 2014 pages scored with leftover trial credits: all Human
+- 73 later 2014 pages also scored: all Human
 - 678 scored 2014 pages total: 0 AI-or-Mixed calls under Pangram's Human/AI/Mixed label
 - capture date does not prove individual human authorship, so this is not a proven-human false-positive rate
 - reserved ranks 170 and 432 had no captured label on the first try; both scored Human on retry

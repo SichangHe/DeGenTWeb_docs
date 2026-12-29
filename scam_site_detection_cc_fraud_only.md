@@ -1,5 +1,9 @@
 # Fraud-Only Sites in the Common Crawl 2 Scam CSV
 
+> The site labels here come from a language model reading captured pages.
+> This document records no check by a person. "Confirmed" refers to that evidence
+> only; it is not a finding that a named site broke the law.
+
 Analysis date: 2026-04-22.
 Input: `data/classify/scam_detection/scam_flagged_cc2.csv`.
 Related artifacts: `scripts/detect_scam_sites_cc2.py`, `docs/scam_site_detection_cc.md`.

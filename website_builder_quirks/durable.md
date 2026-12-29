@@ -6,8 +6,7 @@
 
 - **restriction:** Durable's [pricing page](https://durable.com/pricing) lists
   Free at `$0`, Launch at `$25/month` (`$22/month` in its annual comparison),
-  and Grow at `$49/month` (`$41/month` annually). The cheapest paid route is
-  above a `$12` total budget.
+  and Grow at `$49/month` (`$41/month` annually).
 - **restriction:** the [terms](https://durable.com/terms-of-service) say paid
   fees are advance, recurring, normally non-cancelable, and non-refundable;
   tax is extra. A billing-backed trial automatically charges when it ends unless

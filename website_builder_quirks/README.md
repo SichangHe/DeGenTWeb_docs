@@ -2,8 +2,8 @@
 
 (authored by agents unless marked 🧑)
 
-This tree is the single source for operational quirks of the four builders named
-in the September 15, 2026 “Other website builders” request. Each provider file
+This tree is the single source for operational quirks of four website
+builders. Each provider file
 contains the restrictions established by its cited provider material and marks
 verified evidence gaps as unknown.
 

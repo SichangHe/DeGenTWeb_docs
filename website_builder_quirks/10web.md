@@ -6,8 +6,7 @@
 
 - **restriction:** the live [pricing page](https://10web.io/pricing-platform/)
   embeds AI Starter at `$20` for one monthly site. Its displayed `$10/month`
-  rate requires `$120` prepaid for 12 months. Both exceed a `$12` total budget
-  once the billing period is applied.
+  rate requires `$120` prepaid for 12 months.
 - **restriction:** Free generation requires an account. Full editing requires a
   seven-day Pro trial and card, according to [Get Started for Free](https://help.10web.io/hc/en-us/articles/360021420139-Get-Started-for-Free-on-10Web).
   Restricted actions, including disabling Site Lock, may trigger a charge.

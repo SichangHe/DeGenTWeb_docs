@@ -57,8 +57,7 @@ and [API page](https://www.pangram.com/solutions/api).
 
 Pangram 4 is not rewrite-at-inference: its technical report describes classifier
 inference, while rewriting and mirroring help create training data. The current
-baseline has not been scored because no API credential or approved credit cap is
-available. No Pangram accuracy comparison is claimed.
+baseline has not been scored. No Pangram accuracy comparison is claimed.
 
 [RAIDAR](https://openreview.net/forum?id=bQWE2UqXmf) is the canonical simple
 rewrite comparison: it rewrites once and learns from edit-distance features.
@@ -69,15 +68,12 @@ Changing that model without disclosure would not reproduce the published state.
 [L2D](https://openreview.net/forum?id=2ZUPeEM3FH) is the strongest recent
 runnable rewrite candidate found. Its public detector checkpoint uses four
 rewrites from manually gated `google/gemma-2-9b-it`; the model is about 18.55 GB,
-and the paper reports 96 GB H20 experiments. The current environment has no
-Hugging Face token and had about 11.3 GB free on each A6000 during preflight, so
-no valid runtime or accuracy run was possible.
+and the paper reports 96 GB H20 experiments. It was not run here.
 
 ## Include/defer recommendation
 
-Scoped status: no deployable Pangram scorer, approved price cap, or local
-baseline comparison is currently available. The cost figures below are planning
-estimates, not deployable pricing authorization. Rewrite alternatives remain
+Scoped status: no local Pangram baseline comparison is available. The cost
+figures below are planning estimates. Rewrite alternatives remain
 literature-only and gated on an explicit method/model choice or access and
 compute. Third-builder and newer-human cohorts remain uncollected and
 unevaluated pending provenance, complete detector-score coverage, and a frozen
@@ -92,10 +88,9 @@ Include now:
 
 Defer pending explicit access or design decisions:
 
-- Pangram accuracy claims until research credits or an approved capped pilot and
-  API credential exist
+- Pangram accuracy claims until a pilot is run
 - RAIDAR until the substitute rewrite model and prompt are prespecified
-- L2D until Gemma access and sufficient GPU memory are available
+- L2D until it can be run
 - a third builder until it forms a provenance-documented, adequately sized,
   builder-level holdout with a matched negative/site-type cohort
 - genuinely recent human negatives until authorship has direct provenance; a

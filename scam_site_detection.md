@@ -1,5 +1,9 @@
 # Detecting Potential Fraudulent / Scam Sites in the Search-Result Cohort
 
+> The site labels here come from a language model reading captured pages.
+> This document records no check by a person. "Confirmed" refers to that evidence
+> only; it is not a finding that a named site broke the law.
+
 Analysis date: 2026-04-22. Cohort: 3,596 sites from `site_full_mg` (2,243
 LLM-like, 1,353 human-like), the `selected_for_deep` search-result snapshot.
 

@@ -1,5 +1,9 @@
 # Fraudulent / Scam Sites in the Common Crawl 2 Cohort
 
+> The site labels here come from a language model reading captured pages.
+> This document records no check by a person. "Confirmed" refers to that evidence
+> only; it is not a finding that a named site broke the law.
+
 Analysis date: 2026-04-22.
 Cohort: CC2 `analysis_run_id=7`, `selected_for_deep=true`, `svm_distance IS NOT NULL`
 → 16,033 subdomains (5,857 LLM-like 36.5%, 10,176 human-like 63.5%).

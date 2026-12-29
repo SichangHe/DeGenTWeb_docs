@@ -7,7 +7,6 @@
 - **restriction:** the [AI Builder page](https://www.hostinger.com/ai-website-builder)
   advertises Premium at `$2.99/month`, but requires `$143.52` prepaid for 48
   months and renews at `$10.99/month`. All plans are paid upfront; tax can vary.
-  The advertised deal exceeds a `$12` total budget.
 - **restriction:** refunds immediately terminate the service and erase its data.
   Disabling renewal keeps service only to expiry, according to
   the [cancellation guide](https://www.hostinger.com/support/1583775-how-to-cancel-a-hosting-plan-at-hostinger/).
@@ -18,14 +17,9 @@
   provides a seven-day draft. Trial sites cannot publish, stores cannot
   connect payment methods, Agentic mode gets five credits, and publishing,
   exporting, more credits, or more sites requires payment.
-- **observed restriction (2026-10-02):** the Manual mode free trial does not
-  allow deleting its website to free the single trial site slot. The account
-  offered only `Get plan` and `Edit website`; direct deletion attempts failed
-  with HTTP 401 or 404. Hostinger's automated assistant stated: "No such
-  deletion tool or self-service provider route is available for this trial
-  state." Deleting and recreating trial sites is therefore not a usable
-  baseline collection workflow. This observation applies to the tested free
-  trial, not paid plans. The experiment was abandoned; the 35 saved HTML pages were retained.
+- **observed restriction (October 2026):** the free Manual mode trial allows one
+  site and does not allow deleting it to free the slot, so making many trial
+  sites this way does not work.
 - **restriction:** Premium allows three sites. The higher Unlimited and Cloud
   plans advertise unlimited sites on the [AI Builder page](https://www.hostinger.com/ai-website-builder),
   subject to its linked [Fair Usage Policy](https://www.hostinger.com/legal/hosting-agreement).
@@ -94,7 +88,7 @@
 
 ## Saved trial site and baseline use
 
-🤖 Checked 2026-12-23 on the 35 saved pages of the trial site "Cascadia Footnotes".
+🤖 Checked 2026-12-23 on 35 saved pages of one trial site.
 
 - **result:** usable as AI-generated baseline pages. The site is one site, so it
   adds at most one site to the baseline.
@@ -106,8 +100,4 @@
 - none passes the older `DW_FILTER`: at most 56% of a page's text is in large
   blocks, and that filter needs 75%.
 - not checked: the within-site duplicate-text limit (50%), and detector scores.
-  The pages had no extraction or classification rows in the database.
-- **where:** database `degentweb`, `crawl_src_id` 2308, `crawl_id`
-  135470125-135470159. An export with SHA-256 sums that match the database is in
-  the git-ignored `data/sitegen_hostinger_archives/` of the main repository.
 - the trial site is deleted, so it cannot be crawled again.
