@@ -9,7 +9,7 @@
 - use [UV](https://docs.astral.sh/uv/) to manage Python dependencies
     (`uv sync --all-packages`, `uv add`)
     - note: some dependency like `nvidia-cuda-runtime-cu12` version for
-        Binoculars are unfortunately hardcoded for Exxact; need to change if
+        Binoculars are unfortunately hardcoded for one machine; need to change if
         used on other machine
 - install `ruff` and `maturin[patchelf]`:
 
@@ -42,7 +42,7 @@
     ```
 - after done using the GPU, please allow the tasks to resume:
     ```sh
-    sh /ssd1/sichanghe/DeGenTWeb/resume_bino_server.sh
+    sh resume_bino_server.sh
     ```
 
 ## Restoring PostgreSQL database
