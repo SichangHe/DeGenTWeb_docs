@@ -47,7 +47,7 @@
   ```text
   uv run --isolated --no-project --python 3.13 python \
     build_fulltext_inventory.py \
-    --external-root /ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08
+    --external-root ARTIFACT_DIR
   ```
 
   The output must remain 119 sources, 987 accounts, and 724 primary-result rows.

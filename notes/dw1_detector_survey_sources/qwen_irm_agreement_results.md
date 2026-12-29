@@ -12,7 +12,7 @@ is instruction-model sequence log likelihood minus base-model sequence log
 likelihood, summed over scored tokens. Higher is more AI-like. A mean-per-token
 score is preserved only as a sensitivity and is not used for votes.
 
-This follow-up supports the human's request to add IRM as a comparison. It does
+This follow-up adds IRM as a comparison. It does
 not establish a production replacement: the available corpus is a convenience
 set rather than a new stratified current-generator test, stored Binoculars and
 FastDetectGPT scores are historical rather than fresh same-process forwards,

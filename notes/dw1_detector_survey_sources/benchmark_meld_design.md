@@ -79,12 +79,12 @@ was equivalent to:
 
 ```text
 CUDA_VISIBLE_DEVICES=0,1 uv run --python 3.13 benchmark_meld.py \
-  --artifact-root /ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08 \
+  --artifact-root ARTIFACT_DIR \
   --scores-out benchmark_meld_scores.csv
 ```
 
 `benchmark_meld_python.txt`, `benchmark_meld_packages.txt`,
-`benchmark_meld_gpus.txt`, and `benchmark_meld_model_files.sha256` pin the
+and `benchmark_meld_model_files.sha256` pin the
 interpreter, packages, GPUs/driver, and every model file. Static validation is
 recorded in `benchmark_meld_checks.txt`: ruff 0.14.9 passed check and format, and
 basedpyright 1.36.0 reported zero errors/warnings when explicitly pointed at the

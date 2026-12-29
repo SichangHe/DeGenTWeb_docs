@@ -3,9 +3,7 @@
 Collection date: 2026-08-08, America/Los_Angeles.
 
 This directory is the discoverable external evidence collection for the renewed
-DW1 detector survey. Its canonical absolute path is:
-
-`/ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08`
+DW1 detector survey. `ARTIFACT_DIR` below stands for it.
 
 The collection contains public primary-paper PDFs, raw public arXiv Atom query
 exports, pages returned by anonymous public Google Scholar requests, sanitized
@@ -16,9 +14,7 @@ The sibling survey source directory in the documentation repository preserves
 the benchmark source, raw stdout and stderr, score-level output, and execution
 environment manifests.
 
-No PB state, credential, authenticated endpoint, browser profile, cookie jar,
-persistent browser session, robot-challenge bypass, or human-owned tmux session
-was used. The MELD paper-era companion endpoint returned HTTP 401; its response
+All requests were anonymous. The MELD paper-era companion endpoint returned HTTP 401; its response
 and sanitized headers are retained under `http/`, and the endpoint was not
 bypassed. The Google Scholar response headers were sanitized to remove
 `Set-Cookie`; no returned cookie was stored or sent.

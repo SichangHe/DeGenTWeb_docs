@@ -79,8 +79,8 @@ and creates only these deterministic symbolic links:
 The preserved-artifact replay setup and benchmark command are:
 
 ```text
-cd /ssd1/sichangheagent/dw1/docs
-sh notes/dw1_detector_survey_sources/prepare_composite_model_layout.sh /ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08 /tmp/dw1-rev3-models-replay
+cd DOCS_DIR
+sh notes/dw1_detector_survey_sources/prepare_composite_model_layout.sh ARTIFACT_DIR /tmp/dw1-rev3-models-replay
 /tmp/dw1-meld-venv/bin/python notes/dw1_detector_survey_sources/benchmark_composite_detectors.py --model-root /tmp/dw1-rev3-models-replay --scores-out /tmp/benchmark_composite_detectors_scores-replay.csv
 ```
 
@@ -91,7 +91,7 @@ expected immutable external directory after all model-file hashes pass.
 The successful command was:
 
 ```text
-cd /ssd1/sichangheagent/dw1/docs
+cd DOCS_DIR
 /tmp/dw1-meld-venv/bin/python notes/dw1_detector_survey_sources/benchmark_composite_detectors.py --model-root /tmp/dw1-rev3-models --scores-out /tmp/benchmark_composite_detectors_scores.csv > /tmp/benchmark_composite_detectors_stdout.txt 2> /tmp/benchmark_composite_detectors_stderr.txt
 ```
 

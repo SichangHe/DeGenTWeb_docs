@@ -6,10 +6,9 @@ Research date: 2026-08-07, America/Los_Angeles.
 
 The focus was alternative LLM-text detectors for DW1 that can run on exactly two
 NVIDIA RTX A6000 GPUs and are supported by traceable evidence showing that they
-are not slower than the relevant Binoculars comparison. No numerical meaning was
-invented for “not much slower.” RAG, retrieval, text rewriting, regeneration, and
-multi-perturbation methods were excluded. Public browsing was read-only; no PB,
-authenticated, human, or persistent browser session was used or changed.
+are not slower than the relevant Binoculars comparison. RAG, retrieval, text rewriting, regeneration, and
+multi-perturbation methods were excluded. Public browsing was read-only and
+anonymous.
 
 The canonical paper comparators were fixed before screening candidates:
 
@@ -119,9 +118,8 @@ reproducible primary-source synthesis rather than an exhaustive web census.
 The renewed focus was explicitly recency and high accuracy: public 2025–2026
 detectors that could plausibly match or improve Binoculars while retaining the
 two-A6000, near-DW1-Binoculars-speed, and method-family constraints. Evidence
-collected before the routing pause was preserved, then verified after the manager
-returned the task to running. No authenticated endpoint, PB state, browser profile,
-persistent browser session, or human-owned tmux state was accessed.
+collected earlier was preserved, then verified. Only anonymous
+requests were made.
 
 ### Public discovery
 
@@ -315,8 +313,7 @@ substitute missing paper-era code.
   revision `c2e282cedc8d4ef8dd30d1cc1098d297b26ce258`. Their model-card claims are
   retained as released watchlist evidence, not treated as a DW1 reproduction.
 
-No credential, authenticated model, PB state, persistent browser/session state,
-or human-owned tmux session was accessed.
+Only anonymous requests were made.
 
 ### MELD execution and preservation
 
@@ -329,7 +326,7 @@ the 4,907 texts meeting v5's 100-word minimum.
 
 The first isolated run used Python 3.14 and failed before inference because the
 third-party ModernBERT implementation decorates a function with `torch.compile`,
-which rejects that interpreter. Its raw stdout and stderr are retained. The
+which rejects that interpreter. The
 successful run used Python 3.13; raw stdout, raw stderr, all 8,022 score rows,
 package/interpreter/GPU manifests, and model-file hashes are retained without
 curation. `benchmark_meld_design.md` fixes the question, sample selection, timing
@@ -340,7 +337,7 @@ boundary, metrics, command, and interpretation.
 Every new public paper, raw query, official snapshot, API metadata record, and
 relevant HTTP response is preserved at:
 
-`/ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08`
+`ARTIFACT_DIR`
 
 The collection has its own README and `MANIFEST.sha256` covering every retained
 file other than the ledger itself. `paper_artifacts.md` records the path and key
@@ -571,7 +568,7 @@ model collapse, and ELFEN. Their identities and hashes are in
 The successful screen command was:
 
 ```text
-cd /ssd1/sichangheagent/dw1/docs
+cd DOCS_DIR
 /tmp/dw1-meld-venv/bin/python \
   notes/dw1_detector_survey_sources/benchmark_composite_detectors.py \
   --model-root /tmp/dw1-rev3-models \
@@ -599,9 +596,7 @@ and the immutable DC-PDD archive plus metadata; the README correction is
 included within the same manifest. That predecessor `MANIFEST.sha256` had SHA-256
 `6aeb1d786e1c91eb6c7e3f0723d129a6a562586c57024227c7082bbbdf5f4529`.
 All 274 predecessor entries verified, and a permission audit found zero writable
-collection files or directories. The collection contained only public anonymous evidence;
-no PB, human, authenticated, persistent browser/session, robot-bypass, or
-human-owned tmux state was accessed.
+collection files or directories. The collection contained only public anonymous evidence.
 
 ## 2026-08-09 eval5 full-corpus semantic repair
 
@@ -627,8 +622,7 @@ pdfinfo papers/ARXIV_ID.pdf
 sha256sum papers/ARXIV_ID.pdf
 ```
 
-No credentials, cookies, persistent browser profile, PB, robot-challenge bypass,
-or human-owned tmux state was used. The resulting collection has 288 manifest
+Only anonymous requests were made. The resulting collection has 288 manifest
 entries. `MANIFEST.sha256` has SHA-256
 `e9ae35623cb3b808368cc9729d001bc33940b71148814199402c9d2b4149dd97`;
 all entries and the exact path set verified, and no collection path is writable.
@@ -640,7 +634,7 @@ inventory:
 ```text
 uv run --isolated --no-project --python 3.13 python \
   build_fulltext_inventory.py \
-  --external-root /ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08
+  --external-root ARTIFACT_DIR
 ```
 
 The reproducible output is 119 source rows, 987 exact detector accounts, and 724
@@ -735,7 +729,7 @@ in Appendix K.
 uv run --isolated --no-project --python 3.13 python \
   discover_table_accounts.py \
   --sources coverage_fulltext_sources.tsv \
-  --paper-root /ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08 \
+  --paper-root ARTIFACT_DIR \
   --output coverage_table_candidates.tsv \
   --accounts coverage_fulltext_expected_accounts.tsv \
   --match-output coverage_table_discovery.tsv \
@@ -744,7 +738,7 @@ uv run --isolated --no-project --python 3.13 python \
 uv run --isolated --no-project --python 3.13 python \
   witness_ownership.py \
   --sources coverage_fulltext_sources.tsv \
-  --paper-root /ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08 \
+  --paper-root ARTIFACT_DIR \
   --accounts coverage_fulltext_expected_accounts.tsv \
   --table-candidates coverage_table_candidates.tsv \
   --table-discovery coverage_table_discovery.tsv \

@@ -5,9 +5,7 @@ Run date: 2026-08-08, America/Los_Angeles.
 These searches resolve systems named by composite overview rows when the
 overview bibliography does not supply a public primary paper. They are bounded
 negative evidence, not a claim of universal absence. Requests were anonymous,
-read-only, and made only to public OpenAlex, DBLP, and GitHub endpoints. No
-authenticated state, persistent browser profile, robot-challenge bypass, or PB
-resource was used.
+read-only, and made only to public OpenAlex, DBLP, and GitHub endpoints.
 
 The four exact queries were:
 

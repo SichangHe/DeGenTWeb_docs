@@ -50,7 +50,7 @@ Peak allocated CUDA memory: 15,412.90478515625 MiB
 Median per-document latency divided by the separate controlled DW1 Binoculars
 measurement at batch 8 and 2,048 tokens: 0.040099937342628796. This ratio is an
 arithmetic comparison between two local runs, not a claim about end-to-end service
-throughput or a definition of "not much slower."
+throughput.
 
 Fixed local discrimination check
 Selection: Python random seed 42; 500 available human and 500 available generated

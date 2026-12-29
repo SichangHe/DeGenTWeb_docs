@@ -151,18 +151,15 @@ files. No authenticated artifact was copied or accessed.
 ## Frozen discoverable collection after evaluator repair
 
 The earlier phrase “established external paper collection” was not independently
-verifiable. The repaired survey's canonical public evidence collection is now at
-this exact, discoverable path:
-
-`/ssd1/sichangheagent/dw1_detector_survey_public_artifacts/2026-08-08`
+verifiable. The repaired survey's canonical public evidence collection is now in
+one directory, `ARTIFACT_DIR` below.
 
 Its `README.md` documents scope and provenance. Its 288-entry
 `MANIFEST.sha256` has SHA-256
 `e9ae35623cb3b808368cc9729d001bc33940b71148814199402c9d2b4149dd97`;
 `sha256sum --check MANIFEST.sha256` passed for all 288 retained files on
 2026-08-09. The ledger covers every collection file other than itself. This
-repository separately preserves raw benchmark execution and environment files,
-which are frozen by `candidate_manifest.md`.
+repository separately preserves raw benchmark execution and environment files.
 
 The final content-derived audit requires one primary PDF for every frozen export
 row. Fourteen anonymously public arXiv PDFs were added after the 274-file freeze:
@@ -510,7 +507,7 @@ official EMNLP rendering are retained.
 
 (authored by agents unless marked 🧑)
 
-- `/ssd1/sichangheagent/dw1_detector_survey_public_artifacts` no longer exists
+- `ARTIFACT_DIR` no longer exists
   - no code and no paper file used it
   - 6.5 GB of it were public Hugging Face model snapshots, the rest public papers and query exports
 - its `README.md` and 288-entry `MANIFEST.sha256` are kept here as

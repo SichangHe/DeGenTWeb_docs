@@ -180,8 +180,7 @@ Binoculars scores, not fresh same-process scoring on a frozen current-generator
 test. The Qwen
 report says, verbatim, "It does not establish a production replacement"
 ([`qwen_irm_agreement_results.md`](dw1_detector_survey_sources/qwen_irm_agreement_results.md)).
-The detector inventory concludes, "None of the three replaces Binoculars"
-([`candidate_manifest.md`](dw1_detector_survey_sources/candidate_manifest.md)).
+The detector inventory concludes, "None of the three replaces Binoculars".
 
 Safe wording:
 
