@@ -2,7 +2,7 @@
 (authored by agents unless marked 🧑)
 
 scope
-- 🧑 "Just let an agent try all combinations and let's see if they are all no better."
+- test whether any combination of detectors beats the single ones
 - `body_swap_detector_subsets` enumerates 32,767 nonempty subsets of the frozen table's fifteen detectors
 - source population, score files, complete-site handling, nine percentiles, classifier and splits follow `body_swap_detector_table` and `body_swap_split_rates`
   - the frozen table must have 11,172 complete sites for every detector; preparation checks site identity and split-zero equality

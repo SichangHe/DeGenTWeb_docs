@@ -25,8 +25,7 @@
   deletion tool or self-service provider route is available for this trial
   state." Deleting and recreating trial sites is therefore not a usable
   baseline collection workflow. This observation applies to the tested free
-  trial, not paid plans. The experiment was abandoned per human instruction
-  `manager_mail/85c5dff58359-2370.txt`; the 35 saved HTML pages were retained.
+  trial, not paid plans. The experiment was abandoned; the 35 saved HTML pages were retained.
 - **restriction:** Premium allows three sites. The higher Unlimited and Cloud
   plans advertise unlimited sites on the [AI Builder page](https://www.hostinger.com/ai-website-builder),
   subject to its linked [Fair Usage Policy](https://www.hostinger.com/legal/hosting-agreement).

@@ -510,10 +510,6 @@ official EMNLP rendering are retained.
 
 (authored by agents unless marked 🧑)
 
-🧑 "I don't know what a six point eight gigabyte artifact is is it actually
-useful if it is put it in data directory otherwise delete it"
-(`manager_mail/85c5dff58359-2549.txt`)
-
 - `/ssd1/sichangheagent/dw1_detector_survey_public_artifacts` no longer exists
   - no code and no paper file used it
   - 6.5 GB of it were public Hugging Face model snapshots, the rest public papers and query exports

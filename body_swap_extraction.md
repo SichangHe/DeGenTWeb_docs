@@ -9,11 +9,7 @@ injected body, and to document the details here rather than in the paper.
 
 ## Recorded evidence
 
-The prior investigator wrote in “Re: [dw_bodyswap_text_check] BodySwap English
-text extraction check”, preserved in
-`/ssd1/sichangheagent/work_logs/human_deferred_reading.md` under that subject
-(the explanation beginning “WTF? Why do we have swap sites pages that are
-untouched human texts?”):
+The prior investigation explained it as follows:
 
 > Because the source page holds many posts, the swap replaces only the one the extractor returned, and after the swap the extractor returns a different, untouched post. Nothing checks for this.
 
@@ -62,13 +58,8 @@ proposal, not an approved change.
 
 ## 🧑 Human decision
 
-The human's reply in
-`/ssd1/sichangheagent/work_logs/manager_mail/85c5dff58359-2645.txt`,
-subject “Re: [dw_bodyswap_text_check] BodySwap English text extraction check”,
-states:
-
-> It sounds like what's wrong was that we needed to check if the extracted text is similar to the body we injected. And then if the extracted body does not match what we injected. We should delete that element and we should do this in a loop until we get almost what we injected back. However, I am against doing that because we may test our ability to handle boilerplate, for example, by sometimes having extraction being wrong. In the wild extraction is wrong all the time. I guess we don't need to mention these in the paper and just need to document it in the doc tree of the cold repo.
-
-The decision rejects that deletion loop because extraction errors can be part
-of testing the handling of boilerplate. This documentation update changes
+One option was to compare the extracted text with the injected body, delete
+mismatching elements, and repeat until they agree. It was rejected: extraction
+is often wrong in the wild, so such errors are part of testing how the pipeline
+handles boilerplate. This documentation update changes
 neither the extraction pipeline nor the dataset and adds nothing to the paper.

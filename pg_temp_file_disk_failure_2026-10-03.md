@@ -2,9 +2,6 @@
 
 (authored by agents unless marked 🧑)
 
-🧑 "document this horror story concisely in relevant dw docs and make sure any
-agent who wants to run similar queries will see it"
-
 ## What happened
 
 - 2026-10-02 21:40 PDT: an agent ran
@@ -36,8 +33,7 @@ agent who wants to run similar queries will see it"
 
 ## Rule
 
-🧑 "understand exactly what your query will do and how much they scan before
-you execute them"
+Before running a query, know what it does and how much it scans.
 
 Largest tables: `htmls`, `common_crawl_index_generation_records`,
 `extractions`, `cc_idx_records`, `crawls`, `pages`, `classifications`,

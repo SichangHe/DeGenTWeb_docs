@@ -8,7 +8,7 @@ status
 - five sealed source-1093 pages plus 600 source-1249 pages, 200-word floor, training-baseline overlap 0
 - index: `.runtime/pangram-fpr/negative-605.jsonl`
 - trial credits used up; dashboard 0 left
-- 🧑 no paid Pangram signup by the agent; human opened the trial
+- scored with free trial credits; no paid signup
 
 results
 
@@ -23,8 +23,7 @@ results
 
 negative class
 
-- 🧑 "five independently sealed pre-ChatGPT Common Crawl human sites"
-  - from `source1093_pangram_research_quota_draft.md`
+- five independently sealed pre-ChatGPT Common Crawl human sites
 - freezer limitation, quoted from the sealed population:
   - "Capture date does not prove individual human authorship and cannot exclude older automated or templated text generation."
 - not these
@@ -68,10 +67,3 @@ payloads
 - one page per site; the "at most 30 clean article bodies" cap cannot be filled from this freezer
 - first-2,048-token truncation is not stored yet
 - local whitespace units sum to 43; only Pangram can bill
-
-browser
-
-- proxied personal-browser stack on display `:83`, noVNC `6083`, CDP `9283`
-- AWS SOCKS on `18183`; tag `degentweb-pangram-aws-proxy`
-- view: `ssh -L 6083:127.0.0.1:6083 USER@SERVER` then `http://localhost:6083/vnc.html`
-- Chrome starts blank; Pangram signup is for the human

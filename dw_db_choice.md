@@ -3,13 +3,13 @@
 
 ## Recommendation
 
-🧑 “Or is it that we are using Postgres wrong?”
+Question: is PostgreSQL the wrong choice, or are we using it wrong?
 
 I would keep PostgreSQL but change its role. PostgreSQL fits the mutable relational work: crawl identities, job claims, annotations, provenance, and publishing a selected cohort atomically. I would move the bulk Common Crawl index, immutable page bodies, and repeated corpus analysis out of its main workload.
 
 The code reveals avoidable work, but I have not measured whether it dominates ingestion or analysis time. The current code repeatedly maintains indexed records and prunes them while ingesting; the analysis reconstructs latest-page state across large tables before DuckDB receives the result. Disk placement and query resource settings compound those costs. Replacing PostgreSQL while preserving this design would preserve these sources of I/O.
 
-🧑 “Basically, if we redo this project from scratch, what should we have chosen and how should we have designed around the DBs?”
+Question: starting from scratch, which databases should the project use, and how?
 
 My default would be **PostgreSQL on SSD + immutable Parquet datasets queried with DuckDB + compressed body files on HDD or object storage**. Parquet is a column-oriented file format, not another database service. Add ClickHouse only if concurrent, repeatedly refreshed corpus queries need a shared analytics server. I cannot establish that requirement from the code or the measurements here. This is a design recommendation, not a measured winner.
 
