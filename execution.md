@@ -80,7 +80,7 @@ see also `arguments.md` and `literature.md`
     ```
 
     - note: some dependency like `nvidia-cuda-runtime-cu12` version for
-        Binoculars are unfortunately hardcoded for Exxact; need to change if
+        Binoculars are unfortunately hardcoded for one machine; need to change if
         used on other machine
 - install `uv` and `maturin[patchelf]`:
 
