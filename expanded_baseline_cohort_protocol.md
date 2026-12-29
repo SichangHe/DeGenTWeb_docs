@@ -2,7 +2,7 @@
 
 Status: corrected draft protocol (`expanded-baseline-v3`). No cohort, body-swap
 output, fitted model, or result is claimed here. The body-swap OOD sample count
-remains under debate. This version therefore does not authorize body-swap
+is not settled. This version therefore does not authorize body-swap
 generation; a later protocol version must freeze that count and its source-
 selection rule before generation.
 
@@ -10,14 +10,14 @@ This version supersedes the withdrawn `expanded-baseline-v1` reciprocal-swap
 design and the `expanded-baseline-v2` category split and fixed OOD counts. It
 retains the intended negative-sample transformation.
 
-This protocol covers the source-1067 baseline expansion. The separate primary
+This protocol covers the baseline expansion. The separate primary
 mixed-domain holdout of 10 AI-generated and 10 human sites is outside this
 protocol: remove those sites first, and do not count them or their pages toward
 any target below.
 
 ## Requirements and protocol decisions
 
-Source-1067 requires 200 Wix and 200 B12 sites, approximately 10,000 human
+The expansion requires 200 Wix and 200 B12 sites, approximately 10,000 human
 negative samples, training on only one generator at a time, tests on unseen
 samples from that generator, OOD tests, and OOD treatment of body swaps. It
 also requires most sites of each cohort to be held out.
@@ -58,8 +58,7 @@ The resulting frozen inventory is:
 
 For this protocol, the 10,000-negative-sample target means natural human class-0
 pages: 5,000 matched to Wix sites plus 5,000 matched to B12 sites. This
-interpretation is a protocol decision because source-1067 does not define the
-negative-sample unit. Body-swapped negatives are additional OOD samples and do
+interpretation is a protocol decision. Body-swapped negatives are additional OOD samples and do
 not count toward it.
 
 ## Freeze procedure

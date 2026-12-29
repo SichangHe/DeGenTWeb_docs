@@ -25,9 +25,9 @@ Measured October 5, 2026, around 01:25–01:30 PDT, using read-only catalog quer
 
 The original catalog output includes `htmls ... 3274 GB`, `common_crawl_index_generation_records ... 234 GB ... 88 GB`, and `crawls ... 7801 MB ... 26 GB`. Bodies dominate capacity: HTML occupies about 3.2 TiB. The retained candidate index has an estimated 886 million rows and occupies 323 GiB including indexes. These are allocated sizes, not useful payload or removable bloat. The legacy index is another 129 GiB; similar row estimates do not prove duplicate contents.
 
-The generation table and both indexes are on `ts_ssd1`, whose location is `/ssd1/postgresql17main`. Its primary index alone is 76 GB; its site-order index is 12 GB. `crawls`, `pages`, classifications, and several feature tables are also on SSD. HTML, extractions, and the legacy index heap use the database default tablespace; the manager states: “the PostgreSQL data directory is on a hard drive, `/hdd1`” (task delegation in this conversation). The legacy index's 34 GB primary index is on SSD. Thus “the database is on HDD” conceals a mixed layout.
+The generation table and both indexes are on SSD. Its primary index alone is 76 GB; its site-order index is 12 GB. `crawls`, `pages`, classifications, and several feature tables are also on SSD. HTML, extractions, and the legacy index heap use the database default tablespace, which is on HDD. The legacy index's 34 GB primary index is on SSD. Thus “the database is on HDD” conceals a mixed layout.
 
-The host reported 251 GiB RAM, about 192 GiB available, 1.2 TiB free on SSD, and 4.1 TiB free on HDD. Those values are transient. Moving all 3.2 TiB of HTML to this SSD is not currently possible without changing capacity or retention.
+Moving all 3.2 TiB of HTML to SSD would need more capacity or less retention.
 
 The settings returned `work_mem = 262144 kB`, `hash_mem_multiplier = 2`, `max_parallel_workers_per_gather = 64`, `temp_file_limit = 20971520 kB`, and an empty `temp_tablespaces`. These mean 256 MiB per sort operation, potentially 512 MiB per hash operation, up to 64 workers per gather, and 20 GiB of temporary files per process. Spill still uses the default tablespace. Multiple operations, workers, and queries multiply resource use.
 

@@ -78,9 +78,8 @@ fusionbikes.com.ar,producto/luz-knog-blinder-mini-niner/,20250512054001,78501,24
       .venv/bin/python3 -m degentweb.common_crawl.classify10k
     ```
 
-    This must run with a write-capable `POSTGRES_URI` for the real `degentweb`
-    database. The local `agent_dw` role is read-only on `degentweb` and is only
-    write-capable on `dw_test`, which is not the production dataset.
+    This must run with a write-capable `POSTGRES_URI` for the production
+    database, not a read-only role or the test database.
 
     Add `--aws-extract` only when the AWS extraction workers are intentionally
     available; otherwise the local HTTP downloader is the conservative path.

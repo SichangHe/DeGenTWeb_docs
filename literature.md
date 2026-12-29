@@ -61,8 +61,6 @@
     NewsGuard, 2023
     - NewsGuard found 141 brand have ad on AI-driven site
         - unreliable AI-generated news website (UAIN)
-        - NewsGuard want to charge university \$3,750 for each paper
-            - ⇒ predator org w/ fake data?
     - mainly use Google Ads
     - publish large volume, sometimes 1000 per day
     - [Junk websites filled with AI-generated text are pulling in money from

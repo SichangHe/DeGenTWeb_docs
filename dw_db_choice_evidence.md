@@ -103,7 +103,7 @@ SET
 ------------+------------------------
  pg_default | 
  pg_global  | 
- ts_ssd1    | /ssd1/postgresql17main
+ ts_ssd1    | (path omitted)
 (3 rows)
 
                 relname                | n_live_tup | n_dead_tup | last_analyze | last_autoanalyze 
@@ -222,14 +222,4 @@ SET
 (46 rows)
 
 ROLLBACK
-
-
-=== host snapshot, approximately 01:35 PDT ===
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/nvme0n1    3.5T  2.1T  1.2T  64% /ssd1
-/dev/sda         15T  9.7T  4.1T  71% /hdd1
-               total        used        free      shared  buff/cache   available
-Mem:           251Gi        39Gi        13Gi        17Gi       198Gi       192Gi
-Swap:          2.0Gi       2.0Gi       0.0Ki
-
 ```

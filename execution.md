@@ -32,7 +32,7 @@ want:
 - [ ] inspect bimodal sites manually
 - [ ] inspect near-border sites
     - [ ] inspect filtered-out sites to confirm they are non-AI pages
-- [ ] expand baseline dataset per reviewer feedback
+- [ ] expand baseline dataset
     - [ ] collect additional true positive and true negative scenarios
     - [ ] broaden beyond Wix-style generators
     - [ ] measure accuracy on larger baseline with pre-GPT sites and
@@ -94,7 +94,7 @@ nice-to-have:
 - [ ] verify whether modem.tools is generated
 - [ ] catalog ways to use LLMs to write content
 - [ ] study HTML and JS feature dependencies
-    - [ ] ask Yacin Alhamwy & Adrian Kunz to crawl dependency for sites
+    - [ ] crawl dependency for sites
 - crawling improvements
     - [ ] click cookie banner
     - [ ] SSO sign in
@@ -125,7 +125,7 @@ done:
 
 - [ ] decide which web subsets to sample
     - [ ] study domain registration recency
-        - [ ] evaluate RDAP creation-date reliability (thanks Xiao & Wes)
+        - [ ] evaluate RDAP creation-date reliability
         - DNS registration records proved unreliable
         - [ ] review WhoisXML API data availability and pricing
 - [ ] analyze why existing page reviews yield few insights
